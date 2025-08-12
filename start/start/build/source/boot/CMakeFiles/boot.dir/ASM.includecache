@@ -1,0 +1,14 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+F:/Awork/diyx86OS/start/start/source/boot/boot.h
+
+F:/Awork/diyx86OS/start/start/source/boot/start.S
+boot.h
+F:/Awork/diyx86OS/start/start/source/boot/boot.h
+

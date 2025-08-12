@@ -1,0 +1,11 @@
+F:/Awork/diyx86OS/start/start/build/CMakeFiles/edit_cache.dir
+F:/Awork/diyx86OS/start/start/build/CMakeFiles/rebuild_cache.dir
+F:/Awork/diyx86OS/start/start/build/source/boot/CMakeFiles/boot.dir
+F:/Awork/diyx86OS/start/start/build/source/boot/CMakeFiles/edit_cache.dir
+F:/Awork/diyx86OS/start/start/build/source/boot/CMakeFiles/rebuild_cache.dir
+F:/Awork/diyx86OS/start/start/build/source/loader/CMakeFiles/loader.dir
+F:/Awork/diyx86OS/start/start/build/source/loader/CMakeFiles/edit_cache.dir
+F:/Awork/diyx86OS/start/start/build/source/loader/CMakeFiles/rebuild_cache.dir
+F:/Awork/diyx86OS/start/start/build/source/kernel/CMakeFiles/kernel.dir
+F:/Awork/diyx86OS/start/start/build/source/kernel/CMakeFiles/edit_cache.dir
+F:/Awork/diyx86OS/start/start/build/source/kernel/CMakeFiles/rebuild_cache.dir
